@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>조성민 포트폴리오</title>
+<meta name="description" content="AI 활용 풀스택 엔지니어 조성민의 포트폴리오. 반복 탐색과 마이그레이션은 AI에 맡기고, 아낀 시간을 기획·설계·검증에 사용합니다.">
+<meta property="og:title" content="조성민 포트폴리오">
+<meta property="og:description" content="AI 활용 풀스택 엔지니어 · 6년차">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300..700&family=Noto+Sans+KR:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#top"><span class="brand-mark">{ }</span><span>조성민</span></a>
+    <nav class="topnav" id="topnav">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#etc">Etc.</a>
+    </nav>
+    <div class="topbar-actions">
+      <a class="toplink" href="https://github.com/worldhostm" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn btn-primary btn-sm" href="mailto:chos1909@gmail.com">이메일 보내기</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="메뉴 열기" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ========== HERO ========== -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-sky">
+    <canvas class="stars" id="stars" aria-hidden="true"></canvas>
+    <svg class="mountains" viewBox="0 0 1440 420" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="mBack" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5d6b98"/><stop offset="1" stop-color="#2a3356"/></linearGradient>
+        <linearGradient id="mMid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3c4a78"/><stop offset="1" stop-color="#1f2744"/></linearGradient>
+        <linearGradient id="mFront" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2340"/><stop offset="1" stop-color="#121829"/></linearGradient>
+        <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9eefb"/><stop offset="1" stop-color="#8e9ccb" stop-opacity="0"/></linearGradient>
+      </defs>
+      <polygon fill="url(#mBack)" points="0,300 120,210 210,250 330,150 420,220 520,170 610,240 700,200 790,250 880,190 980,230 1080,140 1170,210 1260,160 1340,220 1440,180 1440,420 0,420"/>
+      <polygon fill="url(#snow)" opacity=".9" points="300,170 330,150 360,175 345,200 318,195"/>
+      <polygon fill="url(#snow)" opacity=".9" points="1050,165 1080,140 1110,170 1095,195 1065,190"/>
+      <polygon fill="url(#snow)" opacity=".8" points="1240,180 1260,160 1285,185 1270,205 1250,200"/>
+      <polygon fill="url(#mMid)" points="0,340 90,290 180,320 290,260 380,310 470,280 560,330 660,290 760,340 860,300 950,335 1040,280 1140,320 1230,290 1320,330 1440,300 1440,420 0,420"/>
+      <polygon fill="url(#mFront)" points="0,400 110,360 200,385 320,340 430,380 540,355 650,395 770,350 890,390 1000,360 1120,395 1230,365 1340,390 1440,370 1440,420 0,420"/>
+    </svg>
+    <div class="hero-fog" aria-hidden="true"></div>
+  </div>
+
+  <div class="hero-content">
+    <p class="eyebrow mono"><span class="brace">{ }</span> DEVELOPER PORTFOLIO</p>
+    <h1 id="hero-title">조성민</h1>
+    <p class="hero-role">AI 활용 풀스택 엔지니어 <span class="dot">·</span> 6년차</p>
+    <p class="hero-lede">반복 탐색과 마이그레이션은 AI에 맡기고,<br>아낀 시간을 기획, 설계 및 검증에 사용합니다.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="mailto:chos1909@gmail.com">이메일 보내기</a>
+      <a class="btn btn-outline" href="https://github.com/worldhostm" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.72 1.23 1.88.87 2.34.67.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"/></svg>
+        GitHub
+      </a>
+      <a class="btn btn-outline" href="#" data-pending="blog">Blog</a>
+    </div>
+  </div>
+
+  <!-- Highlight window (Railway의 hero app-window + story tabs 오마주) -->
+  <div class="hero-window" id="heroWindow">
+    <div class="win-bar">
+      <span class="win-logo mono">{ }</span>
+      <span class="win-crumb">portfolio</span><span class="win-sep">/</span><span class="win-crumb">production</span>
+      <span class="win-title">Highlights</span>
+      <span class="win-avatar" aria-hidden="true"></span>
+    </div>
+    <div class="win-body">
+      <div class="story-panel" id="storyPanel">
+        <p class="story-kicker mono" id="storyKicker">01 · 안정화</p>
+        <p class="story-text" id="storyText">2년 지연 SCM 리뉴얼을 4개월 만에 안정화</p>
+      </div>
+      <div class="story-tabs" role="tablist" aria-label="하이라이트">
+        <button class="story-tab is-active" role="tab" data-i="0" aria-selected="true"><span class="tab-dot"></span>안정화<i class="tab-bar"></i></button>
+        <button class="story-tab" role="tab" data-i="1" aria-selected="false"><span class="tab-dot"></span>품질<i class="tab-bar"></i></button>
+        <button class="story-tab" role="tab" data-i="2" aria-selected="false"><span class="tab-dot"></span>보안<i class="tab-bar"></i></button>
+        <button class="story-tab" role="tab" data-i="3" aria-selected="false"><span class="tab-dot"></span>성능<i class="tab-bar"></i></button>
+        <button class="story-tab" role="tab" data-i="4" aria-selected="false"><span class="tab-dot"></span>서비스<i class="tab-bar"></i></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== STACK MARQUEE ========== -->
+<section class="marquee" aria-label="사용 기술">
+  <div class="marquee-track" id="marqueeTrack">
+    <ul class="marquee-list">
+      <li><img src="assets/icons/react.png" alt="">React</li>
+      <li><img src="assets/icons/nextjs.png" alt="" class="inv">Next.js</li>
+      <li><img src="assets/icons/typescript.png" alt="">TypeScript</li>
+      <li><img src="assets/icons/zustand.png" alt="">Zustand</li>
+      <li><img src="assets/icons/tanstack-query.png" alt="">TanStack Query</li>
+      <li><img src="assets/icons/tiptap.png" alt="">Tiptap</li>
+      <li><img src="assets/icons/echarts.png" alt="">ECharts</li>
+      <li><img src="assets/icons/vue.png" alt="">Vue</li>
+      <li><img src="assets/icons/java.png" alt="">Java</li>
+      <li><img src="assets/icons/nodejs.png" alt="">Node.js</li>
+      <li><img src="assets/icons/express.png" alt="" class="inv">Express</li>
+      <li><img src="assets/icons/mysql.png" alt="">MySQL</li>
+      <li><img src="assets/icons/mongodb.png" alt="">MongoDB</li>
+      <li><img src="assets/icons/redis.png" alt="">Redis</li>
+      <li><img src="assets/icons/oauth2.png" alt="">OAuth 2.0</li>
+      <li><img src="assets/icons/graphql.png" alt="">GraphQL</li>
+      <li><img src="assets/icons/github-actions.png" alt="">GitHub Actions</li>
+      <li><img src="assets/icons/aws.png" alt="">AWS</li>
+      <li><img src="assets/icons/trunk-based.png" alt="">Trunk-Based</li>
+      <li><img src="assets/icons/claude-code.png" alt="">Claude Code</li>
+      <li><img src="assets/icons/dify.png" alt="">Dify</li>
+      <li><img src="assets/icons/llm.png" alt="">LLM</li>
+      <li><img src="assets/icons/figma.png" alt="">Figma</li>
+      <li><img src="assets/icons/google-analytics.png" alt="">Google Analytics</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ========== JOURNEY (rail + stations) ========== -->
+<div class="journey" id="journey">
+  <div class="rail" aria-hidden="true">
+    <div class="rail-line"></div>
+    <div class="train" id="train"><i></i><i></i><i></i></div>
+  </div>
+
+  <!-- 01 ABOUT -->
+  <section class="station tint-blue" id="about" data-station="blue">
+    <span class="station-dot" aria-hidden="true"></span>
+    <div class="about-top">
+      <div class="station-head">
+        <span class="pill">About me</span>
+        <h2>6년차 풀스택 엔지니어,<br>반복은 AI에 맡기고 설계와 검증에 집중합니다</h2>
+        <p class="lead">반복 탐색과 마이그레이션은 AI에 맡기고, 아낀 시간을 설계와 검증에 쓰는 6년차 풀스택 엔지니어입니다.</p>
+      </div>
+      <figure class="profile">
+        <img src="assets/profile.jpg" alt="조성민 프로필 사진" width="400" height="500">
+        <figcaption><strong>조성민</strong><span>풀스택 엔지니어 · 6년차</span></figcaption>
+      </figure>
+    </div>
+
+    <div class="stat-row reveal">
+      <div class="stat"><strong class="mono">4개월</strong><span>2년 지연 리뉴얼 안정화</span></div>
+      <div class="stat"><strong class="mono">약 3만 명</strong><span>AI 검색 MVP 2주 방문자</span></div>
+      <div class="stat"><strong class="mono">1명 · 3개</strong><span>ESG 진단 서비스 운영</span></div>
+    </div>
+
+    <ol class="highlight-cards reveal">
+      <li class="card">
+        <span class="card-num mono">1</span>
+        <h3>LLM 리포트 오류 차단</h3>
+        <p>점수 오기·회사명 환각을 입력/LLM으로 나누고 생성 후 검증으로 차단</p>
+      </li>
+      <li class="card">
+        <span class="card-num mono">2</span>
+        <h3>보안 점검 지적 해소</h3>
+        <p>인증 쿠키를 Next 서버 프록시 뒤로 옮겨 HttpOnly로 전환</p>
+      </li>
+      <li class="card">
+        <span class="card-num mono">3</span>
+        <h3>벤치마크 랭킹 구현</h3>
+        <p>백분위 랭킹을 쿼리부터 차트까지 구현해 3개 서비스에 반영</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- 02 SKILLS -->
+  <section class="station tint-purple" id="skills" data-station="purple">
+    <span class="station-dot" aria-hidden="true"></span>
+    <div class="station-head">
+      <span class="pill">Skills</span>
+      <h2>기술 스택</h2>
+      <p class="lead">프론트엔드에서 출발해 API, 캐시, DB까지 요청 한 번의 전 구간을 다룹니다. AI 도구는 탐색과 초안에 쓰고, 판단과 검증은 직접 합니다.</p>
+    </div>
+
+    <div class="skill-grid reveal">
+      <div class="card skill-card">
+        <h3>Frontend</h3>
+        <ul class="chips">
+          <li><img src="assets/icons/react.png" alt="">React</li>
+          <li><img src="assets/icons/nextjs.png" alt="" class="inv">Next.js</li>
+          <li><img src="assets/icons/typescript.png" alt="">TypeScript</li>
+          <li><img src="assets/icons/zustand.png" alt="">Zustand</li>
+          <li><img src="assets/icons/tanstack-query.png" alt="">TanStack Query</li>
+          <li><img src="assets/icons/tiptap.png" alt="">Tiptap</li>
+          <li><img src="assets/icons/echarts.png" alt="">ECharts</li>
+          <li><img src="assets/icons/vue.png" alt="">Vue</li>
+        </ul>
+      </div>
+      <div class="card skill-card">
+        <h3>Backend</h3>
+        <ul class="chips">
+          <li><img src="assets/icons/java.png" alt="">Java</li>
+          <li><img src="assets/icons/nodejs.png" alt="">Node.js</li>
+          <li><img src="assets/icons/express.png" alt="" class="inv">Express</li>
+          <li><img src="assets/icons/mysql.png" alt="">MySQL</li>
+          <li><img src="assets/icons/mongodb.png" alt="">MongoDB</li>
+          <li><img src="assets/icons/redis.png" alt="">Redis</li>
+          <li><img src="assets/icons/oauth2.png" alt="">OAuth 2.0</li>
+          <li><img src="assets/icons/graphql.png" alt="">GraphQL</li>
+        </ul>
+      </div>
+      <div class="card skill-card">
+        <h3>Infra · DevOps</h3>
+        <ul class="chips">
+          <li><img src="assets/icons/github-actions.png" alt="">GitHub Actions</li>
+          <li><img src="assets/icons/aws.png" alt="">AWS</li>
+          <li><img src="assets/icons/trunk-based.png" alt="">Trunk-Based</li>
+        </ul>
+      </div>
+      <div class="card skill-card">
+        <h3>AI · 협업</h3>
+        <ul class="chips">
+          <li><img src="assets/icons/claude-code.png" alt="">Claude Code</li>
+          <li><img src="assets/icons/dify.png" alt="">Dify</li>
+          <li><img src="assets/icons/llm.png" alt="">LLM</li>
+          <li><img src="assets/icons/figma.png" alt="">Figma</li>
+          <li><img src="assets/icons/google-analytics.png" alt="">Google Analytics</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 풀스택 깊이: 요청 한 번의 전 구간 (Railway canvas 오마주) -->
+    <div class="sub-head reveal">
+      <h3 class="sub-title">풀스택 깊이 <span class="dash">—</span> 요청 한 번의 전 구간</h3>
+      <p>브라우저에서 DB까지, 각 구간에서 직접 만든 것들입니다.</p>
+    </div>
+    <div class="canvas reveal" role="list" aria-label="요청 처리 구간">
+      <div class="canvas-lane mono"><span>FRONTEND</span><span>BACKEND</span></div>
+      <div class="node" role="listitem" data-color="blue">
+        <div class="node-head"><span class="node-icon">⌘</span><div><strong>브라우저</strong><small>React</small></div><span class="node-status"><i></i>Online</span></div>
+        <ul><li>서버 상태(TanStack Query)와 UI 상태(Zustand) 분리</li><li>Tiptap 커스텀 에디터 · 앱 웹뷰</li></ul>
+      </div>
+      <div class="node" role="listitem" data-color="purple">
+        <div class="node-head"><span class="node-icon">▤</span><div><strong>Next 서버</strong><small>프록시 · 인증</small></div><span class="node-status"><i></i>Online</span></div>
+        <ul><li>인증 쿠키를 HttpOnly로 전환해 XSS 탈취 차단</li><li>로그인 · 세션 갱신 · API 호출 중계</li></ul>
+      </div>
+      <div class="node" role="listitem" data-color="green">
+        <div class="node-head"><span class="node-icon">⇄</span><div><strong>API</strong><small>Java · Node</small></div><span class="node-status"><i></i>Online</span></div>
+        <ul><li>OAuth 2.0 토큰 발급 · 은행 연동 API</li><li>숫자는 코드에서 계산 · 검증, 문장만 LLM</li></ul>
+      </div>
+      <div class="node" role="listitem" data-color="orange">
+        <div class="node-head"><span class="node-icon">⚡</span><div><strong>캐시</strong><small>Redis</small></div><span class="node-status"><i></i>Online</span></div>
+        <ul><li>토큰 · 콘텐츠 캐싱</li><li>앱 푸시 피크 트래픽을 과부하 없이 처리</li></ul>
+      </div>
+      <div class="node" role="listitem" data-color="teal">
+        <div class="node-head"><span class="node-icon">⛁</span><div><strong>DB</strong><small>MySQL</small></div><span class="node-status"><i></i>Online</span></div>
+        <ul><li>윈도우 함수로 백분위 · 분포 집계</li><li>재제출 중복 집계 제거 (최신 제출본 기준)</li></ul>
+      </div>
+    </div>
+    <div class="metric-strip reveal">
+      <div><strong class="mono">React 19</strong><span>Next 16 · MUI 7 업그레이드</span></div>
+      <div><strong class="mono">8건</strong><span>보안 점검 지적 해소</span></div>
+      <div><strong class="mono">10→0건</strong><span>리포트 회사명 환각</span></div>
+      <div><strong class="mono">1000→10ms</strong><span>API 응답 시간</span></div>
+      <div><strong class="mono">900→10ms</strong><span>동시 300명/초 부하 통과</span></div>
+    </div>
+
+    <!-- AI 활용 방식 -->
+    <div class="sub-head reveal">
+      <h3 class="sub-title">AI 출력의 이해 병목 해결</h3>
+      <p>AI 에이전트는 코드와 문서를 빠르게 만들지만, 사람이 그 결과를 이해하고 검증하는 속도가 병목이 됩니다.</p>
+    </div>
+    <div class="ai-grid reveal">
+      <div class="card ai-card">
+        <span class="tag mono">ELI5</span>
+        <h4>Explain Like I'm 5</h4>
+        <p>낯선 개념과 변경 이유를 쉬운 말로 먼저 설명하게 해 전체 그림부터 잡습니다.</p>
+      </div>
+      <div class="card ai-card">
+        <span class="tag mono">ASD-STE100</span>
+        <h4>Simplified Technical English</h4>
+        <p>항공 정비 문서용 간소화 기술 영어 규격. 짧은 문장 · 능동태 규칙으로 요약과 리뷰 문서를 읽기 쉽게 고정합니다.</p>
+      </div>
+      <div class="terminal ai-prompt">
+        <div class="term-bar"><span class="term-tab is-active mono">PROMPT</span><span class="term-dots" aria-hidden="true"><i></i><i></i><i></i></span></div>
+        <pre class="mono"><span class="prompt-mark">›</span> 변경 내용을 먼저 ELI5로 3줄 요약해줘.
+<span class="prompt-mark">›</span> 상세 설명은 ASD-STE100 규칙으로 써줘:
+    - 한 문장에 한 가지 내용
+    - 능동태, 문장당 20~25단어 이하
+    - 한 단어는 한 가지 뜻으로만<span class="caret"></span></pre>
+      </div>
+      <div class="card ai-card ai-effect">
+        <span class="tag mono">효과</span>
+        <p>읽는 시간을 줄이고 판단과 검증에 집중합니다. AI가 만든 변경도 직접 설명할 수 있을 만큼 이해한 뒤 반영합니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 EXPERIENCE -->
+  <section class="station tint-green" id="experience" data-station="green">
+    <span class="station-dot" aria-hidden="true"></span>
+    <div class="station-head">
+      <span class="pill">Experience</span>
+      <h2>경력</h2>
+      <p class="lead">금융·커머스 SI에서 출발해, 콘텐츠 플랫폼 풀스택 운영을 거쳐 지금은 ESG 진단 서비스를 만들고 있습니다.</p>
+    </div>
+    <ol class="timeline reveal">
+      <li class="tl-item is-current">
+        <div class="tl-when mono">2025.10 – 현재</div>
+        <div class="tl-body">
+          <h3>아이이에스지 <span class="tl-role">진단셋 팀 / 프론트엔드 선임연구원</span></h3>
+          <p>2년 지연된 SCM 리뉴얼 4개월 만에 안정화 · ESG 진단 서비스 3개를 2명이 운영</p>
+        </div>
+      </li>
+      <li class="tl-item">
+        <div class="tl-when mono" data-pending="period">– 2025.09</div>
+        <div class="tl-body">
+          <h3>찬스웨이브 <span class="tl-role">프론트 선임매니저</span></h3>
+          <p>하나원큐 놀이터 풀스택 개발·운영 · AI 검색 MVP 오픈 2주 약 3만 명 방문</p>
+        </div>
+      </li>
+      <li class="tl-item">
+        <div class="tl-when mono">2023.02 – 2023.07</div>
+        <div class="tl-body">
+          <h3>팬시플레이스</h3>
+          <p>펜시 월렛 PHP 앱을 React로 전환, 계정 관리·토큰 스왑·전송 구현</p>
+        </div>
+      </li>
+      <li class="tl-item">
+        <div class="tl-when mono">2023.01 – 2023.02</div>
+        <div class="tl-body">
+          <h3>클로우플레이크</h3>
+          <p>SKT 렌터카 관리자 Vue 버전 고도화</p>
+        </div>
+      </li>
+      <li class="tl-item">
+        <div class="tl-when mono">2019.09 – 2022.06</div>
+        <div class="tl-body">
+          <h3>라임컴퍼니</h3>
+          <p>신한카드 TM 시스템, NH 스마트뱅킹, 롯데마트 M쿠폰 등</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- 04 PROJECTS -->
+  <section class="station tint-orange" id="projects" data-station="orange">
+    <span class="station-dot" aria-hidden="true"></span>
+    <div class="station-head">
+      <span class="pill">Projects</span>
+      <h2>주요 프로젝트 6개</h2>
+      <p class="lead">AI 리포트 파이프라인 · HttpOnly 인증 전환 · SCM 리뉴얼 · 벤치마크 랭킹 · 하나원큐 놀이터 · AI 검색 MVP</p>
+    </div>
+
+    <div class="projects reveal">
+      <div class="proj-list" role="tablist" aria-label="프로젝트 선택">
+        <button class="proj-tab is-active" role="tab" aria-selected="true" aria-controls="p1" data-target="p1"><span class="mono">01</span><strong>AI 리포트 파이프라인 품질 개선</strong><small>아이이에스지 · 2026.11</small></button>
+        <button class="proj-tab" role="tab" aria-selected="false" aria-controls="p2" data-target="p2"><span class="mono">02</span><strong>HttpOnly 인증 전환</strong><small>아이이에스지 · 2026.11</small></button>
+        <button class="proj-tab" role="tab" aria-selected="false" aria-controls="p3" data-target="p3"><span class="mono">03</span><strong>공급망 ESG 관리 솔루션(SCM) 리뉴얼</strong><small>아이이에스지</small></button>
+        <button class="proj-tab" role="tab" aria-selected="false" aria-controls="p4" data-target="p4"><span class="mono">04</span><strong>벤치마크 백분위 랭킹</strong><small>아이이에스지</small></button>
+        <button class="proj-tab" role="tab" aria-selected="false" aria-controls="p5" data-target="p5"><span class="mono">05</span><strong>하나원큐 놀이터 · 머니트렌드</strong><small>찬스웨이브</small></button>
+        <button class="proj-tab" role="tab" aria-selected="false" aria-controls="p6" data-target="p6"><span class="mono">06</span><strong>AI 서비스 검색 MVP (AIS)</strong><small>찬스웨이브</small></button>
+      </div>
+
+      <div class="proj-panels">
+        <!-- P1 -->
+        <article class="proj" id="p1" role="tabpanel">
+          <header class="proj-head">
+            <h3>AI 리포트 생성 파이프라인 품질 개선</h3>
+            <p class="proj-summary">LLM 리포트의 점수·회사명 오류를 "입력 문제 vs LLM 문제"로 나눠 잡았습니다.</p>
+          </header>
+          <dl class="proj-meta">
+            <div><dt>회사 · 기간</dt><dd>아이이에스지 · 2026.11</dd></div>
+            <div><dt>인원 · 역할</dt><dd><span data-pending="headcount">N명</span> · 데이터 흐름 추적, 워크플로 입력 재설계, 검증 단계 구현</dd></div>
+            <div><dt>기술</dt><dd>Dify, LLM, Java · Node 백엔드, MySQL, Claude Code</dd></div>
+            <div><dt>링크</dt><dd>사내 서비스 (SaaS로 제공 불가)</dd></div>
+          </dl>
+          <div class="proj-metrics">
+            <div><strong class="mono">10건→0건</strong><span>회사명 환각</span></div>
+            <div><strong class="mono">5건↓</strong><span>고객사 재문의</span></div>
+          </div>
+          <div class="psr">
+            <div class="psr-col"><span class="psr-label problem">문제</span><ul><li>LLM 리포트에 점수 표기 오류와 회사명 환각 발생</li><li>고객사 재문의로 이어짐</li></ul></div>
+            <div class="psr-col"><span class="psr-label solution">해결</span><ul><li>역할별 Dify 입력 변수 분리 (question_score · section_score · company_name)</li><li>생성 후 숫자·회사명 검증 단계, 리포트별 workflow_run_id 추적</li><li class="ai-use"><b>AI 활용</b> 고객사별 점수 백엔드 API → Dify → 저장 → PDF 흐름 매핑</li></ul></div>
+            <div class="psr-col"><span class="psr-label result">결과</span><ul><li>점수 표기 오류 3건 → 0건, 회사명 환각 10건 → 0건</li><li>고객사 재문의 5건 감소</li><li>"숫자는 코드, 문장은 LLM" 원칙 확립 → 다른 진단 서비스 3개에 적용</li></ul></div>
+          </div>
+        </article>
+
+        <!-- P2 -->
+        <article class="proj" id="p2" role="tabpanel" hidden>
+          <header class="proj-head">
+            <h3>HttpOnly 인증 전환</h3>
+            <p class="proj-summary">브라우저 스크립트가 인증 쿠키를 읽던 구조를 Next 서버 프록시로 바꿔 XSS 탈취 위험을 없앴습니다.</p>
+          </header>
+          <dl class="proj-meta">
+            <div><dt>회사 · 기간</dt><dd>아이이에스지 · 2026.11</dd></div>
+            <div><dt>인원 · 역할</dt><dd>2명(진단셋 팀) · 인증 프록시 설계·구현</dd></div>
+            <div><dt>기술</dt><dd>Next.js, React, Zustand, TanStack Query, Ky</dd></div>
+            <div><dt>링크</dt><dd>사내 서비스</dd></div>
+          </dl>
+          <div class="proj-metrics">
+            <div><strong class="mono">8건</strong><span>보안 지적 해소</span></div>
+            <div><strong class="mono">HttpOnly</strong><span>인증 쿠키 전환</span></div>
+          </div>
+          <div class="psr">
+            <div class="psr-col"><span class="psr-label problem">문제</span><ul><li>브라우저 스크립트가 인증 쿠키를 직접 읽는 구조</li><li>XSS로 쿠키가 탈취될 위험</li></ul></div>
+            <div class="psr-col"><span class="psr-label solution">해결</span><ul><li>로그인·세션 갱신·API 호출을 맡는 Next 서버 프록시 구현</li><li>보안 패치 버전 업그레이드(React 19 · Next 16 · MUI 7), EOL 라이브러리 교체</li><li class="ai-use"><b>AI 활용</b> Claude Code로 쿠키를 읽는 코드를 전수 조사해 교체, 인증 로직은 직접 리뷰</li></ul></div>
+            <div class="psr-col"><span class="psr-label result">결과</span><ul><li>인증 쿠키 HttpOnly 전환</li><li>보안 점검 지적 8건 해소</li></ul></div>
+          </div>
+        </article>
+
+        <!-- P3 -->
+        <article class="proj" id="p3" role="tabpanel" hidden>
+          <header class="proj-head">
+            <h3>공급망 ESG 관리 솔루션(SCM) 리뉴얼</h3>
+            <p class="proj-summary">2년 가까이 끌던 리뉴얼을 인계받아 입사 4개월 만에 프로덕션에서 안정화했습니다.</p>
+          </header>
+          <dl class="proj-meta">
+            <div><dt>회사 · 기간</dt><dd>아이이에스지</dd></div>
+            <div><dt>인원 · 역할</dt><dd>6명 · 프론트엔드 선임연구원</dd></div>
+            <div><dt>기술</dt><dd>Next.js, React, TypeScript, GitHub Actions, Trunk-Based Development</dd></div>
+            <div><dt>링크</dt><dd>사내 서비스</dd></div>
+          </dl>
+          <div class="proj-metrics">
+            <div><strong class="mono">4개월</strong><span>입사 후 안정화</span></div>
+            <div><strong class="mono">2년</strong><span>지연되던 리뉴얼</span></div>
+            <div><strong class="mono">6개</strong><span>수기 프로세스 코드화</span></div>
+          </div>
+          <div class="psr">
+            <div class="psr-col"><span class="psr-label problem">문제</span><ul><li>2년 가까이 지연된 리뉴얼 프로젝트, AS-IS 코드 인계</li><li>수기로 운영되던 프로세스 자동화</li></ul></div>
+            <div class="psr-col"><span class="psr-label solution">해결</span><ul><li>협력사 ESG 설문 생성·응답 페이지, 해외 공급사용 다국어 처리</li><li>응답 점수 대시보드 차트, 설문 동의용 전자서명 라이브러리</li><li>TBD + GitHub Actions 배포 파이프라인 구축</li></ul></div>
+            <div class="psr-col"><span class="psr-label result">결과</span><ul><li>리뉴얼 버전 PROD 배포, 입사 4개월 만에 안정화 및 인수인계</li><li>수기 운영 6개를 코드로 대체</li></ul></div>
+          </div>
+        </article>
+
+        <!-- P4 -->
+        <article class="proj" id="p4" role="tabpanel" hidden>
+          <header class="proj-head">
+            <h3>벤치마크 백분위 랭킹</h3>
+            <p class="proj-summary">"우리 회사가 동종 업계에서 어디쯤인가"를 백엔드 집계부터 차트까지 혼자 구현했습니다.</p>
+          </header>
+          <dl class="proj-meta">
+            <div><dt>회사 · 기간</dt><dd>아이이에스지</dd></div>
+            <div><dt>인원 · 역할</dt><dd>1명 · 백엔드, 차트 데이터 전담</dd></div>
+            <div><dt>기술</dt><dd>Java(Stream), MySQL, Next.js, ECharts</dd></div>
+            <div><dt>링크</dt><dd>사내 서비스</dd></div>
+          </dl>
+          <div class="proj-metrics">
+            <div><strong class="mono">3개</strong><span>제공 진단 서비스 공통 개선</span></div>
+            <div><strong class="mono" data-pending="latency">900→10ms</strong><span>쿼리 속도 개선</span></div>
+            <div><strong class="mono">300명/초</strong><span>동시 부하 테스트 통과</span></div>
+          </div>
+          <div class="psr">
+            <div class="psr-col"><span class="psr-label problem">문제</span><ul><li>동종 업계 대비 우리 회사 위치를 보여줄 기능 필요</li><li>재제출·제출일 기준 혼재로 중복 집계 발생</li></ul></div>
+            <div class="psr-col"><span class="psr-label solution">해결</span><ul><li>MySQL 윈도우 함수(CUME_DIST · PERCENT_RANK · WITH RECURSIVE)로 백분위·점수 분포 API</li><li>우리 회사 vs 벤치마크 평균 레이더·분포 차트</li><li class="ai-use"><b>AI 활용</b> 쿼리 초안·엣지 케이스 목록을 AI로 뽑고 실제 데이터로 교차 검증</li></ul></div>
+            <div class="psr-col"><span class="psr-label result">결과</span><ul><li>KOSA·GDIN·UNGC 3개 진단 서비스에 제공, 500개 기업 대상</li><li>기존 구현 API 응답 900ms → 10ms, 동시 300명/초 부하 테스트 통과</li><li>부하 테스트 결과를 비개발자용 문서로 공유</li></ul></div>
+          </div>
+        </article>
+
+        <!-- P5 -->
+        <article class="proj" id="p5" role="tabpanel" hidden>
+          <header class="proj-head">
+            <h3>하나원큐 놀이터 · 머니트렌드</h3>
+            <p class="proj-summary">에디터, 웹뷰, 은행 연동 API까지 풀스택으로 만들어 하나원큐 앱에 서비스했습니다.</p>
+          </header>
+          <dl class="proj-meta">
+            <div><dt>회사 · 기간</dt><dd>찬스웨이브</dd></div>
+            <div><dt>인원 · 역할</dt><dd>3명 · 프론트 선임매니저, 에디터·웹뷰·백엔드 API, 하나은행 API팀 협업</dd></div>
+            <div><dt>기술</dt><dd>React, Next.js, TS, Zustand, Tiptap, Express, MongoDB, Redis, OAuth 2.0, AWS</dd></div>
+            <div><dt>링크</dt><dd><a href="https://hanamoneytrend.com" target="_blank" rel="noopener">hanamoneytrend.com ↗</a></dd></div>
+          </dl>
+          <div class="proj-metrics">
+            <div><strong class="mono" data-pending="peak">200 req/s</strong><span>피크 요청 처리</span></div>
+            <div><strong class="mono">1000→10ms</strong><span>캐싱 후 응답</span></div>
+          </div>
+          <div class="psr">
+            <div class="psr-col"><span class="psr-label problem">문제</span><ul><li>에디터, 마케터 등 콘텐츠 운영 비용이 회사 입장에서 부담</li></ul></div>
+            <div class="psr-col"><span class="psr-label solution">해결</span><ul><li>Tiptap 기반 콘텐츠 에디터(커스텀 기능, 이미지 업로드, 예약 발행)</li><li>앱 웹뷰, OAuth 토큰 발급·뉴스 제공 API와 연동 문서</li><li>Redis 토큰·콘텐츠 캐싱</li></ul></div>
+            <div class="psr-col"><span class="psr-label result">결과</span><ul><li>하나원큐 앱 &gt; 놀이터 콘텐츠 서비스로 운영 <span class="muted" data-pending="status">(2025.12 서비스 종료)</span></li><li>앱 푸시 유입 트래픽을 과부하 없이 처리(피크 200 요청/초)</li><li>응답 1000ms → 10ms, API 문서화로 은행 측 소통 및 연동 기간 단축</li></ul></div>
+          </div>
+        </article>
+
+        <!-- P6 -->
+        <article class="proj" id="p6" role="tabpanel" hidden>
+          <header class="proj-head">
+            <h3>AI 서비스 검색 MVP (AIS)</h3>
+            <p class="proj-summary">AI 서비스를 카테고리·랭킹으로 찾는 MVP를 만들어 오픈 2주 만에 약 3만 명이 방문했습니다.</p>
+          </header>
+          <dl class="proj-meta">
+            <div><dt>회사 · 기간</dt><dd>찬스웨이브</dd></div>
+            <div><dt>인원 · 역할</dt><dd>2명 · 프론트 선임매니저, UI 설계부터 배포까지</dd></div>
+            <div><dt>기술</dt><dd>React, Next.js, TypeScript, MongoDB, EC2, Figma, Google Analytics</dd></div>
+            <div><dt>링크</dt><dd data-pending="link">—</dd></div>
+          </dl>
+          <div class="proj-metrics">
+            <div><strong class="mono">약 3만</strong><span>오픈 2주 방문자</span></div>
+            <div><strong class="mono">150%</strong><span>검색 유입 비중</span></div>
+          </div>
+          <div class="psr">
+            <div class="psr-col"><span class="psr-label problem">문제</span><ul><li>다양한 AI 서비스가 쏟아지는 시기, 적절한 AI를 찾고 싶은 사용자 니즈 확인</li></ul></div>
+            <div class="psr-col"><span class="psr-label solution">해결</span><ul><li>카테고리별 AI 서비스 랭킹·간편 검색</li><li>각 서비스의 설명 및 가이드 영상을 화면에 노출</li><li>서비스별 SEO 메타데이터 페이지</li></ul></div>
+            <div class="psr-col"><span class="psr-label result">결과</span><ul><li>오픈 2주 방문자 약 3만 명(GA 기준)</li><li>서비스별 메타데이터(키워드 설정)로 검색 유입 확보, 검색 유입 비중 150%</li></ul></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 ETC -->
+  <section class="station tint-teal" id="etc" data-station="teal">
+    <span class="station-dot" aria-hidden="true"></span>
+    <div class="station-head">
+      <span class="pill">Etc.</span>
+      <h2>그 밖의 프로젝트 · 협업</h2>
+    </div>
+    <div class="table-wrap reveal">
+      <table class="etc-table">
+        <thead><tr><th>회사 · 기간</th><th>프로젝트</th><th>한 일</th><th>기술</th></tr></thead>
+        <tbody>
+          <tr><td>찬스웨이브</td><td>퍼핏랩 ESG 데이터 플랫폼</td><td>SNS 채널별 콘텐츠·랭킹 검색·필터, SEO 메타데이터</td><td class="mono">Next.js, Zustand, MongoDB, S3 · EC2</td></tr>
+          <tr><td>찬스웨이브</td><td>하나은행 애자일랩 홈페이지</td><td>웹·모바일 반응형 리뉴얼</td><td class="mono">HTML, CSS, JavaScript, Figma</td></tr>
+          <tr><td>팬시플레이스 · 2023.02–07</td><td>펜시 월렛 고도화</td><td>PHP 앱을 React로 전환, 계정 관리·토큰 스왑·전송 구현</td><td class="mono">React, GraphQL</td></tr>
+          <tr><td>클로우플레이크 · 2023.01–02</td><td>SKT 렌터카 관리자</td><td>Vue 버전 고도화</td><td class="mono">Vue</td></tr>
+          <tr><td>라임컴퍼니 · 2019.09–2022.06</td><td>신한카드 TM 시스템</td><td>통화 결과 코드화, 시간대·주·월별 통계 보고서</td><td class="mono">—</td></tr>
+          <tr><td>라임컴퍼니</td><td>NH 스마트뱅킹</td><td>2자·3자 사설인증, RSA 암호화</td><td class="mono">—</td></tr>
+          <tr><td>라임컴퍼니</td><td>롯데마트 M쿠폰</td><td>장바구니 API, 쿠폰 적용·실시간 금액 계산</td><td class="mono">—</td></tr>
+          <tr><td>라임컴퍼니</td><td>라인 광고플랫폼 · 효성 ERP · KOBIS</td><td>포인트 관리, 교육 리포트, 통계 화면</td><td class="mono">Oracle, JSP</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="grow-grid reveal">
+      <div class="card">
+        <h3>협업 · 리딩</h3>
+        <ul class="bullets">
+          <li>하나은행 API팀과 협업, API 문서화 및 직접 소통으로 은행 측 연동 기간 단축</li>
+          <li>벤치마크 부하 테스트 결과를 비개발자용 문서로 공유</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>학습 · 대외 활동</h3>
+        <ul class="bullets">
+          <li>ESG 진단 서비스 3개를 1명이 운영</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</div><!-- /journey -->
+
+<!-- ========== SPLIT-FLAP BOARD ========== -->
+<section class="board-section" aria-labelledby="board-title">
+  <h2 id="board-title">숫자로 보는 6년</h2>
+  <p class="lead center">프로젝트에서 실제로 바뀐 수치들입니다.</p>
+  <div class="board" id="board">
+    <div class="board-row" data-label="STABILIZED IN" data-value="4 MONTHS"></div>
+    <div class="board-row" data-label="MVP VISITORS 2W" data-value="30,000"></div>
+    <div class="board-row" data-label="SECURITY FINDINGS" data-value="8 → 0"></div>
+    <div class="board-row" data-label="HALLUCINATIONS" data-value="10 → 0"></div>
+    <div class="board-row" data-label="API LATENCY" data-value="1000 → 10MS"></div>
+    <div class="board-row" data-label="LOAD TEST" data-value="300 RPS"></div>
+  </div>
+</section>
+
+<!-- ========== CLOSING ========== -->
+<section class="closing" aria-labelledby="closing-title">
+  <div class="closing-sky" aria-hidden="true"><canvas class="stars" id="stars2"></canvas></div>
+  <div class="closing-content">
+    <p class="eyebrow mono"><span class="brace">{ }</span> THANK YOU</p>
+    <h2 id="closing-title">감사합니다</h2>
+    <p class="lead center">함께 일할 이야기가 있다면 편하게 연락 주세요.</p>
+    <div class="terminal cta-terminal" id="ctaTerminal">
+      <div class="term-bar">
+        <button class="term-tab is-active mono" data-term="terminal">TERMINAL</button>
+        <button class="term-tab mono" data-term="prompt">PROMPT</button>
+        <span class="term-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+      </div>
+      <div class="term-line mono" data-term-panel="terminal">
+        <span class="term-prompt">$</span> <span class="term-cmd">open mailto:chos1909@gmail.com</span><span class="caret"></span>
+        <button class="copy-btn" data-copy="chos1909@gmail.com" aria-label="이메일 주소 복사">복사</button>
+      </div>
+      <div class="term-line mono" data-term-panel="prompt" hidden>
+        <span class="term-prompt">›</span> <span class="term-cmd">조성민님께 커피챗을 제안하는 메일을 작성해줘</span><span class="caret"></span>
+        <button class="copy-btn" data-copy="조성민님께 커피챗을 제안하는 메일을 작성해줘" aria-label="프롬프트 복사">복사</button>
+      </div>
+    </div>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="mailto:chos1909@gmail.com">chos1909@gmail.com</a>
+      <a class="btn btn-outline" href="https://github.com/worldhostm" target="_blank" rel="noopener">github.com/worldhostm</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div>
+      <h3>Sections</h3>
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#etc">Etc.</a>
+    </div>
+    <div>
+      <h3>Projects</h3>
+      <a href="#projects" data-proj="p1">AI 리포트 파이프라인</a><a href="#projects" data-proj="p2">HttpOnly 인증 전환</a><a href="#projects" data-proj="p3">SCM 리뉴얼</a><a href="#projects" data-proj="p4">벤치마크 랭킹</a><a href="#projects" data-proj="p5">하나원큐 놀이터</a><a href="#projects" data-proj="p6">AI 검색 MVP</a>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <a href="mailto:chos1909@gmail.com">Email</a><a href="https://github.com/worldhostm" target="_blank" rel="noopener">GitHub</a><a href="#" data-pending="blog">Blog</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="mono">© 2026 조성민</span>
+    <span class="status-pill"><i></i>아이이에스지 재직 중</span>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
