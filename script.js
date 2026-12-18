@@ -84,6 +84,7 @@
     { k: '03 · 보안', t: '인증 쿠키 HttpOnly 전환으로 보안 지적 8건 해소' },
     { k: '04 · 성능', t: '벤치마크 랭킹을 쿼리부터 차트까지 단독 구현, 900ms → 10ms' },
     { k: '05 · 서비스', t: '하나원큐 앱 실서비스 · AI 검색 MVP 2주 만에 약 3만 명 방문' },
+    { k: '06 · 사이드', t: '로봇 3D 탐색 서비스 RoboLens를 기획서부터 뷰어·API·CI까지 혼자 구축 중' },
   ];
   const storyTabs = $$('.story-tab');
   const storyKicker = $('#storyKicker');
